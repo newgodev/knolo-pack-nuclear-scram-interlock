@@ -1,0 +1,35 @@
+{
+  "caseId": "permit-normal-single-bypass",
+  "expectedVerdict": "PERMIT_NORMAL_OPERATION",
+  "reactorMode": "POWER_OPERATION",
+  "bypassAuthorized": true,
+  "maintenanceLockoutRequested": false,
+  "dualControlPinVerified": false,
+  "controlRodsFullyInserted": false,
+  "channels": [
+    {
+      "channelId": "CH-A",
+      "state": "OK",
+      "ageMs": 120,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-B",
+      "state": "BYPASSED",
+      "ageMs": 140,
+      "bypassDurationMin": 90
+    },
+    {
+      "channelId": "CH-C",
+      "state": "OK",
+      "ageMs": 110,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-D",
+      "state": "OK",
+      "ageMs": 130,
+      "bypassDurationMin": 0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "license": "Apache-2.0",
+  "findings": [],
+  "overrides": [],
+  "images": [
+    {
+      "scope": "files",
+      "file": "proof/nuclear-scram-interlock.knolo",
+      "sha256": "7be6ccfb38cf8e6e25e7b0a061f0ff9c550774b59e8f2b0278ee46053cc62712",
+      "stateRoot": "sha256-2d723e3864a9953fcdf6a3c843ec82b062207e962a93c028003094a6abd9807b",
+      "bytes": 9044
+    }
+  ]
+}

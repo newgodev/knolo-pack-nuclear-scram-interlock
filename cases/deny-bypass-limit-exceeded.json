@@ -1,0 +1,35 @@
+{
+  "caseId": "deny-bypass-limit-exceeded",
+  "expectedVerdict": "DENY_BYPASS_LIMIT_EXCEEDED_SCRAM",
+  "reactorMode": "POWER_OPERATION",
+  "bypassAuthorized": true,
+  "maintenanceLockoutRequested": false,
+  "dualControlPinVerified": false,
+  "controlRodsFullyInserted": false,
+  "channels": [
+    {
+      "channelId": "CH-A",
+      "state": "BYPASSED",
+      "ageMs": 100,
+      "bypassDurationMin": 45
+    },
+    {
+      "channelId": "CH-B",
+      "state": "BYPASSED",
+      "ageMs": 100,
+      "bypassDurationMin": 30
+    },
+    {
+      "channelId": "CH-C",
+      "state": "OK",
+      "ageMs": 100,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-D",
+      "state": "OK",
+      "ageMs": 100,
+      "bypassDurationMin": 0
+    }
+  ]
+}

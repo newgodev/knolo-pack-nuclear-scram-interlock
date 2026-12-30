@@ -1,0 +1,35 @@
+{
+  "caseId": "permit-cold-shutdown-lockout",
+  "expectedVerdict": "PERMIT_MAINTENANCE_LOCKOUT",
+  "reactorMode": "COLD_SHUTDOWN",
+  "bypassAuthorized": true,
+  "maintenanceLockoutRequested": true,
+  "dualControlPinVerified": true,
+  "controlRodsFullyInserted": true,
+  "channels": [
+    {
+      "channelId": "CH-A",
+      "state": "OK",
+      "ageMs": 95,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-B",
+      "state": "OK",
+      "ageMs": 100,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-C",
+      "state": "OK",
+      "ageMs": 105,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-D",
+      "state": "OK",
+      "ageMs": 110,
+      "bypassDurationMin": 0
+    }
+  ]
+}

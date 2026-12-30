@@ -1,0 +1,35 @@
+{
+  "caseId": "negative-incomplete-null-channel",
+  "expectedVerdict": "ABSTAIN_INCOMPLETE_TELEMETRY",
+  "reactorMode": "POWER_OPERATION",
+  "bypassAuthorized": false,
+  "maintenanceLockoutRequested": false,
+  "dualControlPinVerified": false,
+  "controlRodsFullyInserted": false,
+  "channels": [
+    {
+      "channelId": "CH-A",
+      "state": "OK",
+      "ageMs": 100,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-B",
+      "state": "OK",
+      "ageMs": 110,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-C",
+      "state": "OK",
+      "ageMs": 120,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-D",
+      "state": null,
+      "ageMs": 115,
+      "bypassDurationMin": 0
+    }
+  ]
+}

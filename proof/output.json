@@ -1,0 +1,167 @@
+{
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pins": {
+    "packName": "knolo-pack-nuclear-scram-interlock",
+    "canonicalQuery": "nuclear scram interlock reactor policy rule",
+    "partialQuery": "bypass lockout",
+    "license": "Apache-2.0",
+    "allowPrivateUsed": false,
+    "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+    "pack": "proof/nuclear-scram-interlock.knolo",
+    "policy": "proof/policy.json",
+    "exportReport": "proof/export-report.json",
+    "sha256": "7be6ccfb38cf8e6e25e7b0a061f0ff9c550774b59e8f2b0278ee46053cc62712",
+    "stateRoot": "sha256-2d723e3864a9953fcdf6a3c843ec82b062207e962a93c028003094a6abd9807b",
+    "bytes": 9044,
+    "chunks": 5,
+    "findings": [],
+    "overrides": [],
+    "toolVersions": {
+      "@knolo/box": "0.1.4",
+      "@knolo/cli": "6.2.14",
+      "@knolo/core": "6.2.8",
+      "@knolo/mcp": "0.2.7"
+    }
+  },
+  "receipts": {
+    "full-policy": {
+      "bundleFile": "proof/full-policy.receipt.json",
+      "packFile": "proof/nuclear-scram-interlock.knolo",
+      "query": "nuclear scram interlock reactor policy rule",
+      "limit": 8,
+      "retrievedRuleIds": [
+        "maintenance-mode-lockout",
+        "precedence-receipt-boundary",
+        "scram-two-of-four-voting",
+        "sensor-fault-bypass-limits",
+        "stale-channel-incomplete-log"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_1ee8057a5f0a49eabf0720dc",
+        "byteSha256": "7be6ccfb38cf8e6e25e7b0a061f0ff9c550774b59e8f2b0278ee46053cc62712",
+        "stateRoot": "sha256-2d723e3864a9953fcdf6a3c843ec82b062207e962a93c028003094a6abd9807b",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-2aa6ac343b74eb821698b02245e00eb74523a5cf0cc7a26c544430a2e0fa7ef9",
+        "pack": {
+          "byteSha256": "7be6ccfb38cf8e6e25e7b0a061f0ff9c550774b59e8f2b0278ee46053cc62712",
+          "stateRoot": "sha256-2d723e3864a9953fcdf6a3c843ec82b062207e962a93c028003094a6abd9807b"
+        }
+      }
+    },
+    "partial-policy": {
+      "bundleFile": "proof/partial-policy.receipt.json",
+      "packFile": "proof/nuclear-scram-interlock.knolo",
+      "query": "bypass lockout",
+      "limit": 2,
+      "retrievedRuleIds": [
+        "maintenance-mode-lockout",
+        "sensor-fault-bypass-limits"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_d096c15ef73d461ca011637e",
+        "byteSha256": "7be6ccfb38cf8e6e25e7b0a061f0ff9c550774b59e8f2b0278ee46053cc62712",
+        "stateRoot": "sha256-2d723e3864a9953fcdf6a3c843ec82b062207e962a93c028003094a6abd9807b",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-55b2acb7e62b05ebc7434db2b0fe6c5b1e5e2cb592ac8de97d00cc8a53db1e1b",
+        "pack": {
+          "byteSha256": "7be6ccfb38cf8e6e25e7b0a061f0ff9c550774b59e8f2b0278ee46053cc62712",
+          "stateRoot": "sha256-2d723e3864a9953fcdf6a3c843ec82b062207e962a93c028003094a6abd9807b"
+        }
+      }
+    }
+  },
+  "oracle": {
+    "statesChecked": 3240,
+    "mismatches": 0,
+    "distinctVerdicts": 9
+  },
+  "partialReceiptAbstainProof": {
+    "receiptVerifyOk": true,
+    "retrievedRuleIds": [
+      "maintenance-mode-lockout",
+      "sensor-fault-bypass-limits"
+    ],
+    "missingRuleIds": [
+      "precedence-receipt-boundary",
+      "scram-two-of-four-voting",
+      "stale-channel-incomplete-log"
+    ],
+    "policyDecisionVerdict": "ABSTAIN_INCOMPLETE_POLICY"
+  },
+  "caseResults": [
+    {
+      "caseFile": "cases/deny-bypass-limit-exceeded.json",
+      "caseId": "deny-bypass-limit-exceeded",
+      "expectedVerdict": "DENY_BYPASS_LIMIT_EXCEEDED_SCRAM",
+      "actualVerdict": "DENY_BYPASS_LIMIT_EXCEEDED_SCRAM",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-mode-lockout-in-hot-standby.json",
+      "caseId": "deny-mode-lockout-in-hot-standby",
+      "expectedVerdict": "DENY_MODE_LOCKOUT_VIOLATION",
+      "actualVerdict": "DENY_MODE_LOCKOUT_VIOLATION",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-incomplete-null-channel.json",
+      "caseId": "negative-incomplete-null-channel",
+      "expectedVerdict": "ABSTAIN_INCOMPLETE_TELEMETRY",
+      "actualVerdict": "ABSTAIN_INCOMPLETE_TELEMETRY",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-stale-channel-telemetry.json",
+      "caseId": "negative-stale-channel-telemetry",
+      "expectedVerdict": "ABSTAIN_STALE_CHANNEL_FAIL_CLOSED",
+      "actualVerdict": "ABSTAIN_STALE_CHANNEL_FAIL_CLOSED",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/permit-cold-shutdown-lockout.json",
+      "caseId": "permit-cold-shutdown-lockout",
+      "expectedVerdict": "PERMIT_MAINTENANCE_LOCKOUT",
+      "actualVerdict": "PERMIT_MAINTENANCE_LOCKOUT",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/permit-normal-single-bypass.json",
+      "caseId": "permit-normal-single-bypass",
+      "expectedVerdict": "PERMIT_NORMAL_OPERATION",
+      "actualVerdict": "PERMIT_NORMAL_OPERATION",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/trigger-two-of-four-scram.json",
+      "caseId": "trigger-two-of-four-scram",
+      "expectedVerdict": "TRIGGER_SCRAM_INTERLOCK",
+      "actualVerdict": "TRIGGER_SCRAM_INTERLOCK",
+      "receiptOk": true,
+      "findingsCount": 2
+    }
+  ]
+}

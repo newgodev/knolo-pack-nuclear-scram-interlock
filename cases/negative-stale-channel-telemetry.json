@@ -1,0 +1,35 @@
+{
+  "caseId": "negative-stale-channel-telemetry",
+  "expectedVerdict": "ABSTAIN_STALE_CHANNEL_FAIL_CLOSED",
+  "reactorMode": "POWER_OPERATION",
+  "bypassAuthorized": false,
+  "maintenanceLockoutRequested": false,
+  "dualControlPinVerified": false,
+  "controlRodsFullyInserted": false,
+  "channels": [
+    {
+      "channelId": "CH-A",
+      "state": "OK",
+      "ageMs": 100,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-B",
+      "state": "OK",
+      "ageMs": 110,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-C",
+      "state": "OK",
+      "ageMs": 650,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-D",
+      "state": "OK",
+      "ageMs": 105,
+      "bypassDurationMin": 0
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "caseId": "deny-mode-lockout-in-hot-standby",
+  "expectedVerdict": "DENY_MODE_LOCKOUT_VIOLATION",
+  "reactorMode": "HOT_STANDBY",
+  "bypassAuthorized": true,
+  "maintenanceLockoutRequested": true,
+  "dualControlPinVerified": true,
+  "controlRodsFullyInserted": true,
+  "channels": [
+    {
+      "channelId": "CH-A",
+      "state": "OK",
+      "ageMs": 90,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-B",
+      "state": "OK",
+      "ageMs": 90,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-C",
+      "state": "OK",
+      "ageMs": 90,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-D",
+      "state": "OK",
+      "ageMs": 90,
+      "bypassDurationMin": 0
+    }
+  ]
+}

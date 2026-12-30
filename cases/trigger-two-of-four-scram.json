@@ -1,0 +1,35 @@
+{
+  "caseId": "trigger-two-of-four-scram",
+  "expectedVerdict": "TRIGGER_SCRAM_INTERLOCK",
+  "reactorMode": "POWER_OPERATION",
+  "bypassAuthorized": false,
+  "maintenanceLockoutRequested": false,
+  "dualControlPinVerified": false,
+  "controlRodsFullyInserted": false,
+  "channels": [
+    {
+      "channelId": "CH-A",
+      "state": "TRIP",
+      "ageMs": 80,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-B",
+      "state": "FAULT",
+      "ageMs": 90,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-C",
+      "state": "OK",
+      "ageMs": 85,
+      "bypassDurationMin": 0
+    },
+    {
+      "channelId": "CH-D",
+      "state": "OK",
+      "ageMs": 88,
+      "bypassDurationMin": 0
+    }
+  ]
+}
